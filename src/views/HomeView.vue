@@ -11,7 +11,7 @@ const projects = ref<string[]>([])
 const loading = ref(true)
 const error = ref('')
 
-const URL = ''/* 'http://localhost:8080' */
+const URL = ''//'http://localhost:8080'
 
 onMounted(async () => {
   try {
@@ -61,7 +61,7 @@ onMounted(async () => {
           class="flex items-center justify-between p-4 hover:bg-zinc-900/50 transition-colors group"
         >
           <router-link 
-            :to="`/p/${proj}`" 
+            :to="`/${proj}`" 
             class="text-base font-medium text-[#ACD3E3] group-hover:text-[#D3E3AC] transition-colors flex items-center"
           >
             <span class="text-zinc-600 font-normal">./</span>{{ proj }}

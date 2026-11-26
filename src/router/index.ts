@@ -10,7 +10,7 @@ const router = createRouter({
       component: HomeView,
     },
     {
-      path: '/p/:project',
+      path: '/:project',
       name: 'project',
       component: () => import('@/views/ProjectView.vue'),
     },
